@@ -1,9 +1,9 @@
 # syntax=docker/dockerfile:1
 
-FROM ghcr.io/linuxserver/baseimage-ubuntu:jammy@sha256:946d0cc5fc4ccd6d693d8356abf4b1ffbe51572b3914c708ae641d61340ddcab
+FROM ghcr.io/linuxserver/baseimage-ubuntu:jammy@sha256:05b4bfe5e231f7a3e7ebeda3b47276f16673a86cc7bf1eea0cdb8225b30b5eae
 
 # renovate: datasource=repology depName=ubuntu_22_04/openssh versioning=loose
-ARG OPENSSH_VERSION="1:8.9p1-3ubuntu0.17"
+ARG OPENSSH_VERSION="1:8.9p1-3ubuntu0.18"
 
 # set version label
 ARG BUILD_DATE
